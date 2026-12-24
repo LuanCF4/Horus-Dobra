@@ -7,7 +7,7 @@ Bend an image with a texture, a photo or another layer. Turn a map into its own 
 </p>
 
 <p align="center"><strong>Android · Requires Hórus Design build 201 or later</strong><br>
-<a href="https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.201">Get Hórus Design</a> · <a href="https://github.com/LuanCF4/Horus-Dobra/releases/download/v1.0.0/Dobra-Preview.html">Compare all 12 presets</a> · <a href="LEIA-ME.md">Português</a></p>
+<a href="https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.202">Get Hórus Design</a> · <a href="https://github.com/LuanCF4/Horus-Dobra/releases/download/v1.0.0/Dobra-Preview.html">Compare all 12 presets</a> · <a href="LEIA-ME.md">Português</a></p>
 
 | [![Original · Dobra](images/original.png)](images/original.png) | [![Satin · Dobra](images/satin.png)](images/satin.png) | [![Lava · Dobra](images/lava.png)](images/lava.png) | [![Melted · Dobra](images/melted.png)](images/melted.png) |
 | :---: | :---: | :---: | :---: |
@@ -15,9 +15,19 @@ Bend an image with a texture, a photo or another layer. Turn a map into its own 
 
 Select any image to see the full render. For a before-and-after slider, download the [offline preview](https://github.com/LuanCF4/Horus-Dobra/releases/download/v1.0.0/Dobra-Preview.html) and open it in a browser. These samples were rendered by Hórus using the same practice photo.
 
+## The same presets on a poster
+
+| [![Dobra · Original · poster](images/examples/poster-00.png)](images/examples/poster-00.png) | [![Dobra · Crystal · poster](images/examples/poster-04.png)](images/examples/poster-04.png) | [![Dobra · Fabric · poster](images/examples/poster-07.png)](images/examples/poster-07.png) | [![Dobra · Charcoal · poster](images/examples/poster-12.png)](images/examples/poster-12.png) |
+| :---: | :---: | :---: | :---: |
+| **Original** | **Crystal** | **Fabric** | **Charcoal** |
+
+Compare the edge of the sun with the letters. Crystal breaks both into ripples, while Fabric bends the lettering along folds. Use a smaller displacement when type needs to stay legible.
+
+**[Browse all 24 results side by side](GALLERY.md)** · [Download the interactive preview](https://github.com/LuanCF4/Horus-Dobra/releases/download/v1.0.0/Dobra-Preview.html)
+
 ## Install
 
-1. [Install or update Hórus Design](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.201) on Android 10 or later.
+1. [Install or update Hórus Design](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.202) on Android 10 or later.
 2. Download [Dobra.horusaddon](https://github.com/LuanCF4/Horus-Dobra/releases/download/v1.0.0/Dobra.horusaddon) to your device.
 3. Open **Settings → Addons → Install addon**, select the file and review the requested access.
 4. Open an image and choose **Filters → Distort → Dobra**.

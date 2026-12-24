@@ -4,9 +4,19 @@ Use uma textura, outra camada ou uma imagem do aparelho como mapa de deslocament
 
 **Requer Hórus Design build 201 ou posterior.** [Baixar o addon](https://github.com/LuanCF4/Horus-Dobra/releases/download/v1.0.0/Dobra.horusaddon) · [Comparar os 12 presets](https://github.com/LuanCF4/Horus-Dobra/releases/download/v1.0.0/Dobra-Preview.html) · [English](README.md)
 
+## Os mesmos ajustes em um cartaz
+
+| [![Dobra · Original · cartaz](images/examples/poster-00.png)](images/examples/poster-00.png) | [![Dobra · Cristal · cartaz](images/examples/poster-04.png)](images/examples/poster-04.png) | [![Dobra · Tecido · cartaz](images/examples/poster-07.png)](images/examples/poster-07.png) | [![Dobra · Carvão · cartaz](images/examples/poster-12.png)](images/examples/poster-12.png) |
+| :---: | :---: | :---: | :---: |
+| **Original** | **Cristal** | **Tecido** | **Carvão** |
+
+Compare a borda do sol com as letras. Cristal fragmenta os dois em ondulações e Tecido acompanha as dobras. Reduza o deslocamento para manter o texto legível.
+
+**[Comparar os 24 resultados lado a lado](GALERIA.md)** · [Baixar a prévia interativa](https://github.com/LuanCF4/Horus-Dobra/releases/download/v1.0.0/Dobra-Preview.html)
+
 ## Instalação
 
-1. [Atualize o Hórus Design](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.201) no Android 10 ou posterior.
+1. [Atualize o Hórus Design](https://github.com/LuanCF4/Horus-Design-Android/releases/tag/v1.0.7-beta.202) no Android 10 ou posterior.
 2. Baixe [Dobra.horusaddon](https://github.com/LuanCF4/Horus-Dobra/releases/download/v1.0.0/Dobra.horusaddon).
 3. Em **Configurações → Addons → Instalar addon**, escolha o arquivo e revise os acessos.
 4. Abra uma imagem e vá em **Filtros → Distorção → Dobra**.
