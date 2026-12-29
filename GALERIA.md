@@ -1,14 +1,14 @@
 <a id="top"></a>
 
-# Dobra · Galeria
+# Warp Field · Galeria
 
-[Apresentação](LEIA-ME.md) · [English](GALLERY.md) · [Baixar addon](https://github.com/LuanCF4/Horus-Dobra/releases/download/v1.0.0/Dobra.horusaddon)
+[Apresentação](LEIA-ME.md) · [English](GALLERY.md) · [Baixar addon](https://github.com/LuanCF4/Horus-Dobra/releases/download/v1.0.1/Warp-Field.horusaddon)
 
 O Hórus renderizou cada exemplo abaixo. Abra as imagens em tamanho real para conferir os reflexos e as bordas. A primeira linha mostra os originais.
 
 <a id="set0"></a>
 
-## Dobra
+## Warp Field
 
 | Predefinição | Fotografia | Cartaz SOL |
 | :--- | :---: | :---: |
